@@ -11,5 +11,5 @@
 </p>
 
 <p align="center">
-  <a href="https://jeremaine.dev">portfolio</a> · <a href="https://www.linkedin.com/in/jeremaine-cheong/">linkedin</a>
+  stalk me? <a href="https://jeremaine.dev">portfolio</a> · <a href="https://www.linkedin.com/in/jeremaine-cheong/">linkedin</a>
 </p>
