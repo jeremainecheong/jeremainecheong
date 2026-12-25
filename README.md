@@ -6,8 +6,6 @@
   </picture>
 </p>
 
-<br>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.png">
@@ -16,12 +14,10 @@
   </picture>
 </p>
 
-<br>
-
 <p align="center">
-  <sub>learning: <a href="https://py-free-threading.github.io">free-threaded python</a>, deep diving the living hell out of it.</sub>
+  learning: <a href="https://py-free-threading.github.io">free-threaded python</a>, deep diving the living hell out of it.
 </p>
 
 <p align="center">
-  <sub>go on, stalk me: <a href="https://jeremaine.dev">portfolio</a> · <a href="https://www.linkedin.com/in/jeremaine-cheong/">linkedin</a></sub>
+  go on, stalk me: <a href="https://jeremaine.dev">portfolio</a> · <a href="https://www.linkedin.com/in/jeremaine-cheong/">linkedin</a>
 </p>
